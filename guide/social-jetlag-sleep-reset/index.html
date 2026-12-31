@@ -3,72 +3,89 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>社会的時差ぼけとは？休日明けの眠気と生活リズムを戻す5つの方法 | Sup.</title>
-<meta name="description" content="休日明けに眠い理由を睡眠時間と時刻の差から整理。社会的時差ぼけの意味、睡眠中央時刻の計算、生活リズムを整える5つの方法を紹介します。">
+<title>休日明けに眠いのはなぜ？社会的時差ぼけと睡眠リズムの整え方 | Sup.</title>
+<meta name="description" content="平日と休日の睡眠時間帯がずれる社会的時差ぼけ。睡眠中央時刻の見方と、無理なく睡眠リズムを整えるためのポイントを紹介します。">
 <link rel="canonical" href="https://www.sup-app.org/guide/social-jetlag-sleep-reset/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Sup.">
 <meta property="og:title" content="休日明けに眠いのはなぜ？社会的時差ぼけと睡眠リズムの整え方">
-<meta property="og:description" content="平日と休日の睡眠中央時刻を比べる計算機と、睡眠リズムを整える5つの工夫。">
+<meta property="og:description" content="平日と休日の睡眠時間帯がずれる社会的時差ぼけ。睡眠中央時刻の見方と、無理なく睡眠リズムを整えるためのポイントを紹介します。">
 <meta property="og:url" content="https://www.sup-app.org/guide/social-jetlag-sleep-reset/">
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary">
-<meta name="theme-color" content="#0f5b3e">
 <meta name="referrer" content="no-referrer">
+
 <style>
-:root{--green:#0f5b3e;--ink:#172822;--muted:#52645c;--paper:#fafaf7;--line:#dce6df;--soft:#e8f0eb}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.85 -apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif}a{color:var(--green);text-underline-offset:3px}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #c8835f;outline-offset:3px}header,main,footer{max-width:760px;margin:auto;padding:0 24px}header{padding-top:28px;padding-bottom:22px;display:flex;justify-content:space-between;align-items:center;gap:15px;border-bottom:1px solid var(--line)}.brand{color:var(--ink);font-size:26px;letter-spacing:-1px;font-weight:750;text-decoration:none}.brand span{color:var(--green)}.tag{font-size:12px;color:var(--muted)}main{padding-top:40px;padding-bottom:40px}.kicker{font-size:12px;letter-spacing:2px;font-weight:bold;color:var(--green)}h1{font-size:clamp(28px,5vw,41px);line-height:1.45;letter-spacing:-.03em;margin:10px 0 18px}h2{font-size:24px;line-height:1.5;border-top:1px solid var(--line);padding-top:24px;margin:40px 0 16px}h3{font-size:18px;line-height:1.5;margin:22px 0 8px}p{margin:0 0 17px}.lead{font-size:18px;color:var(--muted)}.meta,.note,footer{font-size:13px;color:var(--muted)}.box{background:white;border:1px solid var(--line);border-radius:14px;padding:22px;margin:24px 0}.callout{background:var(--soft);border-radius:14px;padding:25px;margin:30px 0}.callout h2{border:0;margin:0 0 12px;padding:0}.cta,button{display:inline-block;border:0;border-radius:8px;background:var(--green);color:white;padding:13px 19px;font-weight:bold;font-size:16px;cursor:pointer;text-decoration:none}.cta:hover,button:hover{background:#0a4530}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;min-width:350px;font-size:15px}th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left}th{background:var(--soft)}.result{font-size:21px;font-weight:bold;color:var(--green);margin-top:14px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}label{display:block;font-weight:bold;font-size:14px}input{display:block;width:100%;max-width:100%;min-width:0;border:1px solid #9bad9f;border-radius:6px;padding:9px;margin:4px 0 12px;font:inherit;color:var(--ink);background:white}fieldset{border:0;margin:0;padding:0;min-width:0}legend{font-weight:bold;color:var(--green);margin-bottom:8px}.list{padding-left:23px}.list li{margin-bottom:8px}footer{border-top:1px solid var(--line);padding-top:20px;padding-bottom:36px}small{font-size:13px}@media(max-width:480px){header,main,footer{padding-left:18px;padding-right:18px}.box,.callout{padding:17px}.grid{gap:10px}h2{font-size:21px}header .tag{max-width:150px;text-align:right}}
+*{box-sizing:border-box} :root{--green:#0f5b3e;--ink:#15261e;--bg:#fafaf7;--line:#e2e8df;--muted:#607267}
+body{margin:0;background:var(--bg);font-family:"Noto Sans CJK JP","Hiragino Kaku Gothic ProN",Meiryo,sans-serif;color:var(--ink);line-height:1.85;font-size:16px}
+main{max-width:720px;margin:auto;padding:0 26px 48px} header{display:flex;align-items:baseline;gap:14px;padding:25px 0 18px;border-bottom:1px solid var(--line)}
+.logo{font-size:26px;font-weight:800;letter-spacing:-.045em}.logo b{color:var(--green)}.tag{font-size:12px;color:var(--muted)}
+.preview{font-size:11px;letter-spacing:.04em;color:#725a20;background:#f8efce;border-radius:5px;padding:4px 10px;margin-left:auto;white-space:nowrap}
+.kicker{font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--green);margin-top:32px}
+h1{font-size:clamp(29px,6vw,42px);letter-spacing:-.04em;line-height:1.35;margin:10px 0 17px;font-weight:800}
+.lead{font-size:17px;line-height:1.9;color:#40584a;margin:0 0 25px}.date{color:var(--muted);font-size:12px}
+h2{font-size:23px;line-height:1.4;margin:31px 0 10px;letter-spacing:-.03em}p{margin:8px 0 15px}
+.example{background:#e6eee7;border-radius:16px;padding:20px 23px;margin:22px 0}
+.example h3{margin:0;font-size:16px}.chart{margin-top:15px;font-size:12px}
+.chartgrid{display:grid;grid-template-columns:58px 1fr;align-items:center;gap:9px 6px}
+.bartrack{position:relative;height:31px;background:#f8faf6;border-radius:5px}
+.bar{position:absolute;top:0;height:31px;background:#0f5b3e;color:white;border-radius:5px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:11px;white-space:nowrap}.bar.b{background:#537f62}
+.axis{position:relative;height:16px;font-size:10px;color:#687c6d}.axis span{position:absolute;transform:translateX(-50%)}.axis span:first-child{transform:none}.axis span:last-child{transform:translateX(-100%)}
+.note{font-size:12px;color:#52695a;margin:10px 0 0}.big{color:var(--green);font-size:27px;font-weight:800;line-height:1.2}
+.steps{margin:12px 0 0;padding:0;list-style:none;counter-reset:step}
+.steps li{counter-increment:step;position:relative;padding:12px 0 14px 47px;border-bottom:1px solid var(--line);font-size:15px;line-height:1.7}
+.steps li::before{content:"0" counter(step);font-size:12px;color:var(--green);font-weight:700;position:absolute;left:0;top:14px;background:#e6eee7;border-radius:50%;width:34px;height:34px;display:grid;place-items:center}
+.steps b{display:block;font-size:16px;margin-bottom:4px}.cta{margin:30px 0 20px;padding:22px;background:#0c4533;color:#fff;border-radius:16px}
+.cta h2{margin:0 0 8px;color:#fff;font-size:23px}.cta p{font-size:14px;color:#e3eee7}.button{display:block;background:#fff;color:#0c4533;padding:15px 12px;border-radius:9px;text-align:center;font-size:16px;font-weight:800;text-decoration:none}.cta small{display:block;font-size:11px;margin-top:10px;color:#d5e5db}
+.sources{border-top:1px solid var(--line);font-size:12px;line-height:1.65;color:#51675a}.sources h2{font-size:16px;margin:20px 0 5px}.sources ol{padding-left:20px}.sources a{color:var(--green);overflow-wrap:anywhere}.caution{font-size:13px;color:#52695a}
+a:focus-visible{outline:3px solid #c48738;outline-offset:3px}
+@media(max-width:480px){main{padding:0 19px 40px}.tag{font-size:10px}.preview{font-size:10px;padding:3px 6px}.example{padding:15px}.chartgrid{grid-template-columns:40px 1fr}.bar{font-size:10px}header{gap:8px}.steps li{padding-left:43px}}
+@page{size:A4;margin:15mm 16mm}
+@media print{body{font-size:12px;line-height:1.65}main{max-width:none;padding:0}header{padding:0 0 9px}.kicker{margin-top:21px}h1{font-size:31px;margin:8px 0 11px}.lead{font-size:14px;margin-bottom:12px}h2{font-size:20px;margin-top:20px}.example{margin:15px 0;padding:17px;break-inside:avoid}.steps li{font-size:12px;padding:9px 0 9px 39px}.steps b{font-size:13px}.steps li::before{width:27px;height:27px;top:10px}.cta{margin:16px 0 10px;padding:17px;break-inside:avoid}.cta h2{font-size:19px}.cta p{font-size:12px}.button{font-size:13px;padding:10px}.sources{font-size:10px}.caution{font-size:11px}.page2{break-before:page}.preview{font-size:10px}.note{font-size:10px}}
 </style>
 </head>
-<body>
-<header><a class="brand" href="https://www.sup-app.org/">Sup<span>.</span></a><span class="tag">知的生産者の身体メンテ</span></header>
-<main>
+<body><main>
+<header><span class="logo">Sup<b>.</b></span><span class="tag">知的生産者の身体メンテ</span></header>
 <article>
-<p class="kicker">RECOVERY / SLEEP GUIDE</p>
+<div class="kicker">RECOVERY / SLEEP GUIDE</div>
 <h1>休日明けに眠いのはなぜ？<br>社会的時差ぼけと睡眠リズムの整え方</h1>
 <p class="lead">週末はたっぷり寝たはずなのに、月曜の朝はなかなか起きられない。見直したいのは、睡眠時間の長さだけでなく「いつ寝て、いつ起きるか」です。</p>
-<p class="meta">Sup. 編集部（編集確認：<time datetime="2026-12-31">2026年12月31日</time>）／ 医学的監修は未実施</p>
-<p class="note">広告について：Sup.は紹介リンクを通じて運営されています。本記事に商品広告リンクはありませんが、診断結果ページには紹介リンクが含まれる場合があります。</p>
-<h2>社会的時差ぼけとは？</h2>
-<p>仕事のある日と自由に過ごせる日では、寝る時刻や起きる時刻が変わることがあります。体内時計と仕事など社会生活が求める時間とのずれを、社会的時差ぼけ（ソーシャルジェットラグ）と呼びます。睡眠の中央時刻の差は、このずれを考える一つの指標です。<a href="#ref1">[1]</a></p>
-<p>年末年始や連休で夜更かしと朝寝坊が続くと、仕事の時間帯に戻る際につらさを感じることがあります。ただし休日に長く眠るのは、平日の睡眠不足を補っている場合もあります。夜更かしだけでなく、睡眠時間が自分にとって十分かを先に確認してください。<a href="#ref2">[2]</a></p>
-<div class="box">
+<p class="date">編集確認日：2026年12月31日</p>
+<h2>01. 睡眠の「時間帯」に注目する</h2>
+<p>仕事のある日と休日で睡眠時刻が大きく異なることがあります。このような体内時計と社会生活の時間とのずれを、社会的時差ぼけ（ソーシャルジェットラグ）と呼びます。<sup>[1]</sup></p>
+<p>平日の睡眠不足を休日に補う場合もあるので、休日の寝坊だけを悪者にしないことが大切です。まず睡眠時間を十分に確保できているかを確認しましょう。<sup>[2]</sup></p>
+<div class="example">
 <h3>同じ8時間でも、眠る時間帯はずれる</h3>
-<div class="table-wrap"><table><thead><tr><th>架空例</th><th>睡眠時刻</th><th>中央時刻</th></tr></thead><tbody><tr><td>平日</td><td>23:00〜07:00</td><td>03:00</td></tr><tr><td>休日</td><td>02:00〜10:00</td><td>06:00</td></tr></tbody></table></div>
-<p class="result">睡眠の中央時刻の差：3時間</p><p class="note">これは説明用の例です。時刻差だけで睡眠障害の有無を判断することはできません。</p>
+<div class="chart" aria-label="例：平日23時から7時、休日2時から10時。睡眠の中央時刻の差は3時間。">
+<div class="chartgrid"><span>平日</span><div class="bartrack"><div class="bar" style="left:7.14%;width:57.14%">23:00 – 07:00</div></div><span>休日</span><div class="bartrack"><div class="bar b" style="left:28.57%;width:57.14%">02:00 – 10:00</div></div><span></span><div class="axis"><span style="left:0%">22時</span><span style="left:28.57%">2時</span><span style="left:57.14%">6時</span><span style="left:85.71%">10時</span><span style="left:100%">12時</span></div></div>
 </div>
-<h2>自分の睡眠中央時刻を計算する</h2>
-<p>代表的な仕事の日と休日について、実際に眠り始めた時刻と起きた時刻を入力してください。睡眠中央時刻は、寝始めから睡眠時間の半分が経過した時刻です。日付をまたぐ場合も計算できます。</p>
-<div class="box">
-<form id="calc"><div class="grid">
-<fieldset><legend>仕事の日</legend><label for="wb">眠り始め</label><input id="wb" type="time" value="23:00" required><label for="ww">起床</label><input id="ww" type="time" value="07:00" required></fieldset>
-<fieldset><legend>休日</legend><label for="fb">眠り始め</label><input id="fb" type="time" value="02:00" required><label for="fw">起床</label><input id="fw" type="time" value="10:00" required></fieldset>
-</div><button type="submit">時刻差を計算する</button></form><div id="result" role="status" aria-live="polite" class="result">例：3時間</div><p id="detail" class="note">平日03:00・休日06:00（ともに睡眠8時間）</p>
-<noscript><p>計算機の利用にはJavaScriptが必要です。上の表のように手計算でも確認できます。</p></noscript><p class="note">単純な時計時刻の比較です。時刻差は24時間の円周上の短い方を表示します。夜勤・分割睡眠・中途覚醒の評価には適しません。入力内容はページ内だけで計算し、保存・送信しません。</p>
+<p><span class="big">3時間</span>　睡眠の中央時刻の差</p>
+<p class="note">平日の中央時刻は3時、休日は6時。これは時間帯の違いを理解するための架空例です。差があるだけで病気を判断することはできません。</p>
 </div>
-<h2>まず1週間、3つの情報を記録する</h2>
-<p>眠り始めた時刻、起きた時刻、起床時の休養感を、仕事の日と休日で記録します。できれば実際の睡眠時間と日中の眠気も記録しましょう。<a href="#ref2">[2]</a></p>
-<p>休日の方が長く寝ているなら、平日の睡眠が足りていない可能性もあります。早起きを無理に優先するのではなく、必要な睡眠時間を確保できる生活予定に変えるところから始めてください。</p>
-<h2>生活リズムを戻す5つの方法</h2>
-<h3>1. 起床時刻をできる範囲で揃える</h3><p>睡眠を削らず、就寝の予定も合わせて見直し、仕事の日と休日の起床の差を少しずつ小さくします。</p>
-<h3>2. 朝は光を取り入れる</h3><p>起きたらカーテンを開け、朝の時間帯に明るい場所で過ごす習慣を作ります。</p>
-<h3>3. 昼間に身体を動かす</h3><p>通勤や休憩中の歩行など、無理のない日中の活動を取り入れます。</p>
-<h3>4. 夜の刺激を減らす</h3><p>夕方以降のカフェイン、夜の飲酒、明るい画面を見直しましょう。眠るための飲酒は避けます。</p>
-<h3>5. 休み明けにも記録を続ける</h3><p>睡眠時間だけではなく休養感や日中の眠気も振り返り、続けられる習慣を一つ決めましょう。<a href="#ref2">[2]</a></p>
-<h2>仕事始めの3日前からできること</h2>
-<p>例えば普段23時〜7時に眠る人が、連休中は2時〜10時にずれているときの計画例です。睡眠時間を保てるよう就寝・起床両方の時刻を動かします。眠れないときは無理をせず、個人のペースに合わせてください。</p>
-<div class="table-wrap"><table><thead><tr><th>目安</th><th>睡眠の予定</th><th>補足</th></tr></thead><tbody><tr><td>3日前</td><td>01:00〜09:00</td><td>朝の光を取り入れる</td></tr><tr><td>2日前</td><td>00:00〜08:00</td><td>夜の予定を早める</td></tr><tr><td>前日</td><td>23:00〜07:00</td><td>必要な睡眠を確保</td></tr></tbody></table></div><p class="note">架空の予定例。3日で体内時計が必ず戻るという意味ではありません。 睡眠の時間帯には個人差があり、交代勤務の人には別の配慮が必要です。</p>
-<h2>サプリを買う前に確認したいこと</h2><p>眠気の原因が睡眠不足や生活時間のずれとは限らず、サプリで時差が解消する保証もありません。まず生活時間と休養感を整理し、商品を増やすことより睡眠を確保することを優先しましょう。</p>
-<p>十分な睡眠を取っても強い眠気や不調が続く場合、生活に支障がある場合は医療機関に相談してください。眠気が強いときは運転など危険を伴う行動を避けてください。</p>
-<div class="callout"><h2>睡眠だけでは説明しきれない不調も、整理してみよう。</h2><p>Sup.では、今気になる悩みを選び、質問に答えることで、セルフケアを考える手がかりを整理できます。</p><a class="cta" href="https://www.sup-app.org/#diagnose">無料で悩みを選んでみる →</a><p class="note" style="margin-top:12px;margin-bottom:0">登録不要。医療上の診断・治療や効果を保証するものではありません。</p></div>
-<h2>参考資料</h2><ol class="list"><li id="ref1">Wittmann M, et al. Social jetlag: misalignment of biological and social time. Chronobiol Int. 2006;23(1–2):497–509. <a href="https://pubmed.ncbi.nlm.nih.gov/16687322/">PubMed</a>（社会的時差ぼけの概念）</li><li id="ref2">厚生労働省 <a href="https://www.mhlw.go.jp/content/001305530.pdf">健康づくりのための睡眠ガイド2023</a>、<a href="https://www.mhlw.go.jp/content/10904750/001313357.pdf">成人向けGood Sleepガイド</a>（睡眠時間・生活習慣の一般的な指針）</li></ol><p class="note">出典確認：2026年12月31日。研究は集団の知見であり、個人の症状の原因を断定するものではありません。本記事は一般的な情報提供を目的としています。</p>
-</article></main><footer><a href="https://www.sup-app.org/">Sup. トップへ</a> ／ 知的生産者の身体メンテ</footer>
-<script>
-"use strict";
-const form=document.getElementById("calc"),result=document.getElementById("result"),detail=document.getElementById("detail");
-function minutes(t){const [h,m]=t.split(":").map(Number);return h*60+m}
-function sleep(b,w){const start=minutes(b),duration=(minutes(w)-start+1440)%1440;if(!duration)return null;return {duration,mid:(start+duration/2)%1440}}
-function clock(n){n=Math.round(n)%1440;return String(Math.floor(n/60)).padStart(2,"0")+":"+String(n%60).padStart(2,"0")}
-function duration(n){n=Math.round(n);return Math.floor(n/60)+"時間"+(n%60? n%60+"分":"")}
-function diff(a,b){const d=Math.abs(a-b);return Math.min(d,1440-d)}
-form.addEventListener("submit",e=>{e.preventDefault();const v=id=>document.getElementById(id).value;const a=sleep(v("wb"),v("ww")),b=sleep(v("fb"),v("fw"));if(!a||!b){result.textContent="眠り始めと起床の時刻を確認してください。";detail.textContent="同じ時刻は0時間と24時間を区別できません。";return}result.textContent="睡眠中央時刻の差："+duration(diff(a.mid,b.mid));detail.textContent="仕事の日 "+clock(a.mid)+"（"+duration(a.duration)+"）／ 休日 "+clock(b.mid)+"（"+duration(b.duration)+"）";});
-</script></body></html>
+<h2>02. まず1週間、3つの数字を記録する</h2>
+<p>就寝した時刻、起床した時刻、起きた後の休養感を記録します。できれば実際に眠っていた時間も確認し、平日と休日の平均を比べてみましょう。<sup>[3]</sup></p>
+<p>休日の方が長く眠っているなら、平日の睡眠が足りていない可能性もあります。早起きを無理に優先するより、必要な睡眠時間を確保できる予定に変えることから始めてください。</p>
+<div class="page2">
+<h2>03. 生活リズムを整える5つの工夫</h2>
+<ol class="steps">
+<li><b>起床時刻をできる範囲で揃える</b>仕事の日だけ無理に早く起きるのではなく、休日との時刻差を小さくします。睡眠不足を増やさないよう就寝時刻も見直しましょう。</li>
+<li><b>朝は光を取り入れる</b>起きたらカーテンを開け、朝の時間帯に明るい場所で過ごす習慣を作ります。</li>
+<li><b>昼間に身体を動かす</b>通勤や休憩中の歩行など、日中の活動を増やします。自分が続けられる範囲で十分です。</li>
+<li><b>夜の刺激を減らす</b>寝る前のカフェイン、飲酒、明るい画面を見直します。飲酒を寝つきのために使うことは避けましょう。</li>
+<li><b>休み明けにも続けて記録する</b>睡眠時間だけでなく休養感や日中の眠気を振り返り、次に見直す習慣を一つ決めましょう。</li>
+</ol>
+<p class="note">参考：[2] 厚生労働省の成人向け睡眠ガイド、[4] 働く人の睡眠と健康。</p>
+<div class="cta">
+<h2>睡眠だけでは説明しきれない不調も、整理してみよう。</h2>
+<p>Sup.では、今気になる悩みを選び、質問に答えることで、セルフケアを考える手がかりを整理できます。</p>
+<a class="button" href="https://www.sup-app.org/#diagnose" rel="noreferrer">無料で悩みを選んでみる →</a>
+<small>登録不要。医療上の診断・治療や効果の保証ではありません。結果ページには紹介リンクが含まれる場合があります。</small>
+</div>
+<p class="caution">十分な睡眠を取っても強い眠気や不調が続く場合、生活に支障がある場合は医療機関に相談してください。眠気の強いときは運転など危険を伴う行動を避けてください。本稿は一般的な情報提供であり、個人の診断や治療を目的としません。</p>
+<section class="sources"><h2>参考資料</h2>
+<ol>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/16687322/" rel="noreferrer">Wittmann M. et al. (2006), Social jetlag: misalignment of biological and social time.</a> Chronobiology International.</li>
+<li><a href="https://www.mhlw.go.jp/content/001305530.pdf#page=13" rel="noreferrer">厚生労働省「健康づくりのための睡眠ガイド2023」成人版</a></li>
+<li><a href="https://e-kennet.mhlw.go.jp/wp/wp-content/themes/targis_mhlw/pdf/check-sleep.pdf" rel="noreferrer">厚生労働省「睡眠チェックシート」</a></li>
+<li><a href="https://kokoro.mhlw.go.jp/e_sleep/" rel="noreferrer">厚生労働省「働く人の睡眠と健康」</a></li>
+</ol></section></div></article></main></body></html>
