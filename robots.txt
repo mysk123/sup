@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.sup-app.org/sitemap.xml
