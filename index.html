@@ -1378,6 +1378,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 </style>
 </head>
 <body>
+<aside id="sup-analytics-preference" aria-label="アクセス計測の設定" hidden style="font:13px/1.6 system-ui,sans-serif;color:#40584a;background:#f4f7f3;border:1px solid #dbe7de;border-radius:9px;padding:10px 14px;margin:10px auto;max-width:720px"></aside>
 <div class="container" id="app"></div>
 <script>
 // ------------------------------------------------------------
@@ -3850,6 +3851,7 @@ let state = {
 };
 
 function setState(updates) {
+  if (updates.screen && updates.screen !== 'home' && typeof window.supAnalyticsSuspend === 'function') window.supAnalyticsSuspend();
   state = Object.assign({}, state, updates);
   render();
   window.scrollTo({ top: 0, behavior: 'instant' });
@@ -4374,5 +4376,6 @@ window.restart = () => setState({ screen: 'intake', questionIndex: 0, answers: {
 
 render();
 </script>
+<script src="/assets/sup-analytics.js" data-context="lp" defer></script>
 </body>
 </html>
